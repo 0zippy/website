@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zosia – moja wizytówka</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="baner">
+    <p class="baner-emoji">&#x1F338;&#x1F4DA;&#x1F3D0;</p>
+    <h1>Cześć, jestem Zosia!</h1>
+    <p class="baner-podpis">Czytam mangi, uczę się języków i trenuję siatkówkę.</p>
+    <nav>
+      <a href="#o-mnie">O mnie</a>
+      <a href="#mangi">Mangi</a>
+      <a href="#jezyki">Języki</a>
+      <a href="#treningi">Treningi</a>
+    </nav>
+  </header>
+
+  <main>
+
+  </main>
+
+</body>
+</html>
