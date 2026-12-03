@@ -1,30 +1,243 @@
-<!DOCTYPE html>
-<html lang="pl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zosia – moja wizytówka</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
+selektor {
+  właściwość: wartość;
+  inna-właściwość: wartość;
+}
+:root {
+  --tlo: #ffd5e2;
+  --karta: #b7ffb1;
+  --tekst: #2d2a32;
+  --akcent: #d6336c;
+  --akcent-2: #7048e8;
+  --szary: #6c6772;
+  --linia: #230867;
+  --podswietlenie: #ff946a;
+  --zaokraglenie: 16px;
+}
 
-<body>
+* {
+  box-sizing: border-box;
+}
 
-<header class="baner">
-    <p class="baner-emoji">&#x1F338;&#x1F4DA;&#x1F3D0;</p>
-    <h1>Cześć, jestem Zosia!</h1>
-    <p class="baner-podpis">Czytam mangi, uczę się języków i trenuję siatkówkę.</p>
-    <nav>
-      <a href="#o-mnie">O mnie</a>
-      <a href="#mangi">Mangi</a>
-      <a href="#jezyki">Języki</a>
-      <a href="#treningi">Treningi</a>
-    </nav>
-  </header>
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+  color: var(--tekst);
+  background: var(--tlo);
+}
+.baner {
+  padding: 3rem 1rem 2rem;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, var(--akcent), var(--akcent-2));
+}
 
-  <main>
+.baner h1 {
+  margin: 0.5rem 0;
+  font-size: 2.5rem;
+}
 
-  </main>
+.baner-emoji {
+  margin: 0;
+  font-size: 2.5rem;
+}
 
-</body>
-</html>
+.baner-podpis {
+  margin: 0 0 1.5rem;
+  font-size: 1.2rem;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+nav a {
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  color: white;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: var(--karta);
+  border-radius: var(--zaokraglenie);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+  color: var(--akcent);
+}
+/* ---------- MANGI ---------- */
+
+.filtry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filtr {
+  padding: 0.4rem 1rem;
+  border: 2px solid var(--akcent);
+  border-radius: 999px;
+  color: var(--akcent);
+  background: var(--karta);
+  font: inherit;
+  cursor: pointer;
+}
+
+.filtr.aktywny {
+  color: white;
+  background: var(--akcent);
+}
+
+.siatka-mang {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.manga {
+  padding: 1rem;
+  border-left: 5px solid var(--akcent-2);
+  border-radius: 10px;
+  background: var(--tlo);
+}
+
+.manga h3 {
+  margin: 0;
+}
+
+.manga .autor {
+  margin: 0 0 0.5rem;
+  color: var(--szary);
+  font-size: 0.9rem;
+}
+
+.gwiazdki {
+  color: #e8a400;
+  font-size: 1.2rem;
+}
+
+.etykieta {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  color: white;
+  background: var(--akcent-2);
+  font-size: 0.8rem;
+}
+
+.blad {
+  color: #c92a2a;
+  font-weight: bold;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem;
+  border-bottom: 1px solid var(--linia);
+  text-align: left;
+}
+
+th {
+  color: white;
+  background: var(--akcent-2);
+}
+
+tr.dzisiaj {
+  font-weight: bold;
+  background: var(--podswietlenie);
+}
+/* ---------- JĘZYKI ---------- */
+
+.lista-jezykow {
+  padding: 0;
+  list-style: none;
+}
+
+.lista-jezykow li {
+  margin-bottom: 1rem;
+}
+
+.lista-jezykow span {
+  display: block;
+}
+
+progress {
+  width: 100%;
+  height: 1rem;
+  accent-color: var(--akcent-2);
+}
+
+/* ---------- TRENINGI ---------- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.6rem;
+  border-bottom: 1px solid var(--linia);
+  text-align: left;
+}
+
+th {
+  color: white;
+  background: var(--akcent-2);
+}
+
+tr.dzisiaj {
+  font-weight: bold;
+  background: var(--podswietlenie);
+}
+
+/* ---------- STOPKA ---------- */
+
+footer {
+  padding: 1rem;
+  text-align: center;
+  color: var(--szary);
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
+
+footer a {
+  color: var(--akcent);
+}
+
+/* ---------- TELEFON ---------- */
+
+@media (max-width: 600px) {
+  .baner h1 {
+    font-size: 1.8rem;
+  }
+
+  section {
+    padding: 1rem;
+  }
+}
+

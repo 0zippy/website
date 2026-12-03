@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Misia - moja wizytówka</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="baner">
+    <p class="baner-emoji">&#x1F338;</p>
+    <h1>Cześć, jestem Misia :3</h1>
+    <p class="baner-podpis">Czytam mangi, rysuje i pływam.</p>
+    <nav>
+      <a href="#o-mnie">O mnie</a>
+      <a href="#mangi">Mangi</a>
+      <a href="#muzyka">muzyka</a>
+    </nav>
+  </header>
+
+  <main>
+
+<section id="o-mnie">
+      <h2>O mnie</h2>
+      <p>Mam 16 lat i chodzę do liceum na profil z rozszerzoną informatyką.
+         W wolnym czasie czytam mangi, rysuję i gram w siatkówkę w szkolnej drużynie.
+         Marzę o tym, żeby kiedyś pojechać do Japonii.</p>
+    </section>
+
+        <section id="jezyki">
+      <h2>Języki, których się uczę</h2>
+      <ul class="lista-jezykow">
+        <li>
+          <span>&#x1F1EC;&#x1F1E7; Angielski – B2</span>
+          <progress value="75" max="100">75%</progress>
+        </li>
+        <li>
+          <span>&#x1F1EF;&#x1F1F5; Japoński – początki (hiragana!)</span>
+          <progress value="20" max="100">20%</progress>
+        </li>
+        <li>
+          <span>&#x1F1EA;&#x1F1F8; Hiszpański – A2</span>
+          <progress value="40" max="100">40%</progress>
+        </li>
+      </ul>
+    </section>
+
+    <section id="mangi">
+      <h2>Moje ulubione mangi</h2>
+      <div class="filtry">
+        <button class="filtr aktywny" data-status="wszystkie">Wszystkie</button>
+        <button class="filtr" data-status="czytam">Czytam</button>
+        <button class="filtr" data-status="przeczytana">Przeczytane</button>
+        <button class="filtr" data-status="w planach">W planach</button>
+      </div>
+      <p id="komunikat">Ładuję listę mang...</p>
+      <div id="lista-mang" class="siatka-mang"></div>
+    </section>
+
+    <section id="treningi">
+      <h2>Mój grafik treningów</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Dzień</th>
+            <th>Trening</th>
+            <th>Godzina</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-dzien="1"><td>Poniedziałek</td><td>Siatkówka</td><td>16:00</td></tr>
+          <tr data-dzien="2"><td>Wtorek</td><td>Odpoczynek</td><td>–</td></tr>
+          <tr data-dzien="3"><td>Środa</td><td>Siatkówka</td><td>16:00</td></tr>
+          <tr data-dzien="4"><td>Czwartek</td><td>Basen</td><td>17:30</td></tr>
+          <tr data-dzien="5"><td>Piątek</td><td>Siatkówka</td><td>15:00</td></tr>
+          <tr data-dzien="6"><td>Sobota</td><td>Rower z rodziną</td><td>10:00</td></tr>
+          <tr data-dzien="0"><td>Niedziela</td><td>Odpoczynek</td><td>–</td></tr>
+        </tbody>
+      </table>
+      <p id="dzisiaj"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Stronę zrobiłam sama w HTML, CSS i JavaScript © 2026</p>
+    <p>
+      <a href="https://github.com/NAZWA-KONTA/wizytowka">Kod strony na GitHubie</a>
+      ·
+      <a href="#">&#x2191; Do góry</a>
+    </p>
+  </footer>
+
+</body>
+
+</html>
