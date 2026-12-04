@@ -1,44 +1,38 @@
 {
   "mangi": [
     {
-      "tytul": "krewetka 1",
-      "autor": "Tatsuya Endo",
+      "tytul": "Mashle",
+      "autor": "Hajima Komoto",
       "gatunek": "komedia",
       "ocena": 5,
-      "status": "czytam",
-      "opis": "Szpieg, zabójczyni i dziewczynka, która czyta w myślach udają zwykłą rodzinę."
+      "status": "czytam"
     },
     {
-      "tytul": "krewetka 2",
-      "autor": "Haruichi Furudate",
-      "gatunek": "sport",
+      "tytul": "Witch Hat Atelier",
+      "autor": "Kamome Shirahama",
+      "gatunek": "fantasy",
       "ocena": 5,
-      "status": "przeczytana",
-      "opis": "Manga o siatkówce – przez nią zaczęłam trenować!"
+      "status": "przeczytana"
     },
     {
-      "tytul": "krewetka 3",
-      "autor": "Natsuki Takaya",
-      "gatunek": "romans",
-      "ocena": 4,
-      "status": "przeczytana",
-      "opis": "Rodzina, na której ciąży klątwa zwierząt chińskiego zodiaku."
+      "tytul": "Bungou Stray Dogs",
+      "autor": "Kafka Asagiri i Sango Harukawa",
+      "gatunek": "thriller",
+      "ocena": 5,
+      "status": "przeczytana"
     },
     {
       "tytul": "Frieren",
       "autor": "Kanehito Yamada, Tsukasa Abe",
       "gatunek": "fantasy",
-      "ocena": 5,
-      "status": "czytam",
-      "opis": "Elfka-czarodziejka po zakończeniu wielkiej przygody uczy się, czym jest czas."
+      "ocena": 4,
+      "status": "przeczytana"
     },
     {
-      "tytul": "krewetka 5",
-      "autor": "Naoko Takeuchi",
-      "gatunek": "magical girl",
-      "ocena": 3,
-      "status": "w planach",
-      "opis": "Klasyka, którą wszyscy znają – czas wreszcie ją przeczytać."
+      "tytul": "Apothecary Diaries",
+      "autor": "Natsu Hyuga",
+      "gatunek": "slice of life, thriller",
+      "ocena": 4
     }
   ]
 }
