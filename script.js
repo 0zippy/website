@@ -63,7 +63,25 @@ function pokazMangi(mangi) {
     lista.append(karta);
   }
 }
+const przyciski = document.querySelectorAll('.filtr');
 
+for (const przycisk of przyciski) {
+  przycisk.addEventListener('click', () => {
+    for (const p of przyciski) {
+      p.classList.remove('aktywny');
+    }
+    przycisk.classList.add('aktywny');
+
+    const status = przycisk.dataset.status;
+
+    if (status === 'wszystkie') {
+      pokazMangi(wszystkieMangi);
+    } else {
+      const wybrane = wszystkieMangi.filter((manga) => manga.status === status);
+      pokazMangi(wybrane);
+    }
+  });
+}
 
 
 wczytajMangi();

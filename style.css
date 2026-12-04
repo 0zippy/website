@@ -3,14 +3,14 @@ selektor {
   inna-właściwość: wartość;
 }
 :root {
-  --tlo: #ffd5e2;
-  --karta: #b7ffb1;
-  --tekst: #2d2a32;
-  --akcent: #d6336c;
-  --akcent-2: #7048e8;
-  --szary: #6c6772;
-  --linia: #230867;
-  --podswietlenie: #ff946a;
+  --tlo: #ffe2e2;
+  --karta: #eaff8a;
+  --tekst: #2c1635;
+  --akcent: #3c4cff;
+  --akcent-2: #ffcc7f;
+  --szary: #8725ff;
+  --linia: #3400b8;
+  --podswietlenie: #ffab61;
   --zaokraglenie: 16px;
 }
 
@@ -28,7 +28,7 @@ body {
 .baner {
   padding: 3rem 1rem 2rem;
   text-align: center;
-  color: white;
+  color: rgb(0, 0, 0);
   background: linear-gradient(135deg, var(--akcent), var(--akcent-2));
 }
 
