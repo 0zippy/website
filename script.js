@@ -4,7 +4,7 @@ const wiersz = document.querySelector(`tr[data-dzien="${dzisiaj}"]`);
 if (wiersz) {
   wiersz.classList.add('dzisiaj');
   const trening = wiersz.children[1].textContent;
-  document.querySelector('#dzisiaj').textContent = `Dzisiaj w planie: ${trening} \u{1F4AA}`;
+  document.querySelector('#dzisiaj').textContent = `Dzisiaj w planie: ${trening} \u{1F4AB}`;
 }
 
 let wszystkieMangi = [];
@@ -52,7 +52,7 @@ function pokazMangi(mangi) {
     gwiazdki.classList.add('gwiazdki');
     gwiazdki.textContent = '\u{2605}'.repeat(manga.ocena) + '\u{2606}'.repeat(5 - manga.ocena);
 
-    const opis = document.createElement('p');
+     const opis = document.createElement('p');
     opis.textContent = manga.opis;
 
     const etykieta = document.createElement('span');

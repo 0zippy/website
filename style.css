@@ -3,11 +3,11 @@ selektor {
   inna-właściwość: wartość;
 }
 :root {
-  --tlo: #ffe2e2;
-  --karta: #eaff8a;
-  --tekst: #2c1635;
-  --akcent: #3c4cff;
-  --akcent-2: #ffcc7f;
+  --tlo: #f9d9ff;
+  --karta: #ffffff;
+  --tekst: #084257;
+  --akcent: #ffc48c;
+  --akcent-2: #f28fff;
   --szary: #8725ff;
   --linia: #3400b8;
   --podswietlenie: #ffab61;
@@ -34,11 +34,6 @@ body {
 
 .baner h1 {
   margin: 0.5rem 0;
-  font-size: 2.5rem;
-}
-
-.baner-emoji {
-  margin: 0;
   font-size: 2.5rem;
 }
 
@@ -124,7 +119,7 @@ h2 {
 }
 
 .manga .autor {
-  margin: 0 0 0.5rem;
+  margin: 000.5rem;
   color: var(--szary);
   font-size: 0.9rem;
 }
@@ -144,7 +139,7 @@ h2 {
 }
 
 .blad {
-  color: #c92a2a;
+  color: #c92a35;
   font-weight: bold;
 }
 table {
@@ -204,7 +199,7 @@ td {
 }
 
 th {
-  color: white;
+  color: rgb(0, 0, 0);
   background: var(--akcent-2);
 }
 
@@ -228,16 +223,3 @@ footer p {
 footer a {
   color: var(--akcent);
 }
-
-/* ---------- TELEFON ---------- */
-
-@media (max-width: 600px) {
-  .baner h1 {
-    font-size: 1.8rem;
-  }
-
-  section {
-    padding: 1rem;
-  }
-}
-

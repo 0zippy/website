@@ -3,7 +3,7 @@
     {
       "tytul": "Mashle",
       "autor": "Hajima Komoto",
-      "gatunek": "komedia",
+      "gatunek": "komedia, fantasy",
       "ocena": 5,
       "status": "czytam"
     },
@@ -19,7 +19,7 @@
       "autor": "Kafka Asagiri i Sango Harukawa",
       "gatunek": "thriller",
       "ocena": 5,
-      "status": "przeczytana"
+      "status": "czytam"
     },
     {
       "tytul": "Frieren",
@@ -32,7 +32,8 @@
       "tytul": "Apothecary Diaries",
       "autor": "Natsu Hyuga",
       "gatunek": "slice of life, thriller",
-      "ocena": 4
+      "ocena": 4,
+      "status":"przeczytana"
     }
   ]
 }
