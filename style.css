@@ -223,3 +223,9 @@ footer p {
 footer a {
   color: var(--akcent);
 }
+img.avatar {
+  display: block;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
