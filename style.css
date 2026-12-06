@@ -223,9 +223,10 @@ footer p {
 footer a {
   color: var(--akcent);
 }
-img.avatar {
+img.banana-cat {
   display: block;
-  width: 100px;
-  height: 100px;
+  margin: 0 auto;
+  width: 10px;
+  height: 10px;
   object-fit: cover;
 }
