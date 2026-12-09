@@ -3,14 +3,14 @@ selektor {
   inna-właściwość: wartość;
 }
 :root {
-  --tlo: #f9d9ff;
+  --tlo: #ffd8fc;
   --karta: #ffffff;
   --tekst: #084257;
-  --akcent: #ffc48c;
-  --akcent-2: #f28fff;
+  --akcent: #ffac5e;
+  --akcent-2: #ee8bff;
   --szary: #8725ff;
   --linia: #3400b8;
-  --podswietlenie: #ffab61;
+  --podswietlenie: #fff9ac;
   --zaokraglenie: 16px;
 }
 
@@ -28,7 +28,7 @@ body {
 .baner {
   padding: 3rem 1rem 2rem;
   text-align: center;
-  color: rgb(0, 0, 0);
+  color: rgb(34, 6, 38);
   background: linear-gradient(135deg, var(--akcent), var(--akcent-2));
 }
 
@@ -51,7 +51,7 @@ nav {
 nav a {
   padding: 0.4rem 1rem;
   border-radius: 999px;
-  color: white;
+  color: var(--karta);
   text-decoration: none;
   background: rgba(255, 255, 255, 0.2);
 }
@@ -97,7 +97,7 @@ h2 {
 }
 
 .filtr.aktywny {
-  color: white;
+  color:var(--karta);
   background: var(--akcent);
 }
 
