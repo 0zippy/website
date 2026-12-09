@@ -1,4 +1,4 @@
-const dzisiaj = new Date() .getDay();
+const dzisiaj = new Date().getDay();
 const wiersz = document.querySelector(`tr[data-dzien="${dzisiaj}"]`);
 
 if (wiersz) {
@@ -13,19 +13,21 @@ const lista = document.querySelector('#lista-mang');
 const komunikat = document.querySelector('#komunikat');
 
 async function wczytajMangi() {
-  try {
-    const odpowiedz = await fetch('mangi.json');
-    if (!odpowiedz.ok) {
-      throw new Error(`Serwer odpowiedział kodem ${odpowiedz.status}`);
+    try {
+        const odpowiedz = await fetch('mangi.json');
+        
+        if (!odpowiedz.ok) {
+            throw new Error(`Serwer odpowiedział kodem ${odpowiedz.status}`);
+        }
+        const dane = await odpowiedz.json();
+        wszystkieMangi = dane.mangi;
+        pokazMangi(wszystkieMangi);
+
+    } catch (blad) {
+        console.error(blad);
+        komunikat.textContent = 'Nie udało się wczytać listy mang';
+        komunikat.classList.add('blad');
     }
-    const dane = await odpowiedz.json();
-    wszystkieMangi = dane.mangi;
-    pokazMangi(wszystkieMangi);
-  } catch (blad) {
-    console.error(blad);
-    komunikat.textContent = 'Nie udało się wczytać listy mang \u{1F622}';
-    komunikat.classList.add('blad');
-  }
 }
 
 function pokazMangi(mangi) {
@@ -52,7 +54,7 @@ function pokazMangi(mangi) {
     gwiazdki.classList.add('gwiazdki');
     gwiazdki.textContent = '\u{2605}'.repeat(manga.ocena) + '\u{2606}'.repeat(5 - manga.ocena);
 
-     const opis = document.createElement('p');
+    const opis = document.createElement('p');
     opis.textContent = manga.opis;
 
     const etykieta = document.createElement('span');
@@ -63,24 +65,29 @@ function pokazMangi(mangi) {
     lista.append(karta);
   }
 }
-const przyciski = document.querySelectorAll('.filtr');
 
-for (const przycisk of przyciski) {
-  przycisk.addEventListener('click', () => {
-    for (const p of przyciski) {
-      p.classList.remove('aktywny');
-    }
-    przycisk.classList.add('aktywny');
 
-    const status = przycisk.dataset.status;
 
-    if (status === 'wszystkie') {
-      pokazMangi(wszystkieMangi);
-    } else {
-      const wybrane = wszystkieMangi.filter((manga) => manga.status === status);
-      pokazMangi(wybrane);
-    }
-  });
+
+  const przyciski = document.querySelectorAll('.filtr');
+
+  for (const przycisk of przyciski) {
+    przycisk.addEventListener('click', () => {
+      for (const p of przyciski) {
+        p.classList.remove('aktywny');
+      }
+      przycisk.classList.add('aktywny');
+
+      const status = przycisk.dataset.status; //data-status=
+
+      if (status === 'wszystkie') {
+        pokazMangi(wszystkieMangi);
+      } else {
+        const wybrane = wszystkieMangi.filter((manga) => manga.status === status);
+        pokazMangi(wybrane);
+      }
+    });
+
 }
 
 

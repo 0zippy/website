@@ -1,14 +1,14 @@
-selektor {
+/* selektor {
   właściwość: wartość;
   inna-właściwość: wartość;
-}
+} */
 :root {
   --tlo: #ffd8fc;
   --karta: #ffffff;
   --tekst: #084257;
   --akcent: #ffac5e;
   --akcent-2: #ee8bff;
-  --szary: #8725ff;
+  --fiolecik: #8725ff;
   --linia: #3400b8;
   --podswietlenie: #fff9ac;
   --zaokraglenie: 16px;
@@ -120,7 +120,7 @@ h2 {
 
 .manga .autor {
   margin: 000.5rem;
-  color: var(--szary);
+  color: var(--fiolecik);
   font-size: 0.9rem;
 }
 
@@ -132,7 +132,7 @@ h2 {
 .etykieta {
   display: inline-block;
   padding: 0.1rem 0.6rem;
-  border-radius: 999px;
+  border-radius: 100px;
   color: white;
   background: var(--akcent-2);
   font-size: 0.8rem;
@@ -150,7 +150,7 @@ table {
 th,
 td {
   padding: 0.6rem;
-  border-bottom: 1px solid var(--linia);
+  border-bottom: 1px dotted var(--linia);
   text-align: left;
 }
 
@@ -191,8 +191,7 @@ table {
   border-collapse: collapse;
 }
 
-th,
-td {
+th, td {
   padding: 0.6rem;
   border-bottom: 1px solid var(--linia);
   text-align: left;
@@ -203,7 +202,7 @@ th {
   background: var(--akcent-2);
 }
 
-tr.dzisiaj {
+tr.dzisiaj {  
   font-weight: bold;
   background: var(--podswietlenie);
 }
@@ -213,7 +212,7 @@ tr.dzisiaj {
 footer {
   padding: 1rem;
   text-align: center;
-  color: var(--szary);
+  color: var(--fiolecik);
 }
 
 footer p {
